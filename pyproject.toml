@@ -1,0 +1,14 @@
+[project]
+name = "patient-management-system"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.136.0",
+    "pydantic>=2.13.2",
+    "scikit-learn>=1.8.0",
+    "streamlit>=1.56.0",
+    "uvicorn>=0.44.0",
+    "watchdog>=6.0.0",
+]
